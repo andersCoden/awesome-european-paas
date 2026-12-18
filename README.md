@@ -4,10 +4,6 @@ A curated list of European platform-as-a-service (PaaS) providers — deploy
 apps on EU infrastructure with GDPR data residency, without managing
 servers or Kubernetes.
 
-> Maintained by the [Dorca Cloud](https://dorca.dev) team. Listings are
-> alphabetical and include competitors; corrections and additions are
-> welcome via pull request.
-
 ## Platforms
 
 - [Clever Cloud](https://www.clever-cloud.com/) — European PaaS with managed databases and object storage.
